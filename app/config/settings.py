@@ -60,7 +60,7 @@ INSTALLED_APPS = [
     'django.contrib.sites',
     # packages
     'django_extensions',
-    'django_simple_plausible',
+    'django_analytics_tags',
     # apps
     'skurut'
 ]
@@ -210,5 +210,8 @@ MEDIA_ROOT = env('MEDIA_ROOT')
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-PLAUSIBLE_SITES = env.str("PLAUSIBLE_SITES", default=None)
-PLAUSIBLE_SCRIPT_URL = env.str("PLAUSIBLE_SCRIPT_URL", default=None)
+ANALYTICS = {
+    "PROVIDER": env.str("ANALYTICS_PROVIDER", ""),
+    "DOMAIN_ID": env.str("ANALYTICS_DOMAIN_ID", ""),
+    "SCRIPT_URL": env.str("ANALYTICS_SCRIPT_URL", ""),
+}

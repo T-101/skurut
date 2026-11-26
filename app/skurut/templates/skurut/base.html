@@ -1,4 +1,4 @@
-<!DOCTYPE html>{% load static plausible %}
+<!DOCTYPE html>{% load static django_analytics_tags %}
 <html lang="en">
 <head>
     {% block title %}
@@ -22,6 +22,6 @@
 
 {% block content %}
 {% endblock %}
-{% plausible %}
+{% django_analytics_tags %}
 </body>
 </html>
